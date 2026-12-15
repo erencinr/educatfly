@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EducatFLY · Havacılık ve Uzay Kulübü</title>
+  <meta name="description" content="EducatFLY Havacılık ve Uzay Kulübü: okullarda bir yıl boyunca model uçak, kodlanabilir drone, kendin yap drone ve model roket atölyeleri.">
+  <meta name="theme-color" content="#b9cde9">
+  <link rel="preload" as="image" href="f3p.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=brand4">
+</head>
+<body class="home">
+
+  <div class="stage" id="stage">
+    <canvas class="sky sky--back" id="skyBack" aria-hidden="true"></canvas>
+    <nav class="flock" id="flock" aria-label="Atölyeler">
+      <a class="fly" href="serbest-ucus.html" data-key="ucak">
+        <span class="fly__img" data-model="ucak" role="img" aria-label="Lastik motorlu serbest uçuş model uçağı"></span>
+        <span class="fly__tag">Serbest Uçuş<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+      <a class="fly" href="kulup.html#f3p" data-key="f3p">
+        <span class="fly__img" data-model="f3p" role="img" aria-label="EducatFLY salon akrobasi uçağı"></span>
+        <span class="fly__tag">F3P<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+      <a class="fly" href="kendin-yap-drone.html" data-key="diy">
+        <span class="fly__img" data-model="diy" role="img" aria-label="Kendin yap drone"></span>
+        <span class="fly__tag">Kendin Yap Drone<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+      <a class="fly" href="model-roket.html" data-key="roket">
+        <span class="fly__img" data-model="roket" role="img" aria-label="Model roket"></span>
+        <span class="fly__tag">Model Roket<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+    </nav>
+    <canvas class="sky sky--front" id="skyFront" aria-hidden="true"></canvas>
+  </div>
+  <div class="veil" id="veil" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="EducatFLY ana sayfa"><img src="assets/img/Educat_FLY_Renkli.png" alt="EducatFLY" width="1600" height="713"></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menüyü aç" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+  </header>
+
+  <main class="hero-cap">
+    <h1 class="hero-cap__title">Havacılık ve Uzay Kulübü</h1>
+    <p class="hero-cap__sub">Kulübün ilk dersinde her öğrenci kendi model uçağını yapmaya başlıyor.</p>
+  </main>
+
+  <a class="card" href="kulup.html">
+    <span class="card__foot">Yıllık kulüp programı <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+  </a>
+
+  <nav class="menu" id="menu" aria-label="Menü" aria-hidden="true">
+    <div class="menu__inner">
+      <ol class="menu__list">
+        <li><a href="serbest-ucus.html">Serbest Uçuş</a></li>
+        <li><a href="kodlanabilir-drone.html">Kodlanabilir Drone</a></li>
+        <li><a href="kendin-yap-drone.html">Kendin Yap Drone</a></li>
+        <li><a href="model-roket.html">Model Roket</a></li>
+      </ol>
+      <div class="menu__side">
+        <p class="menu__label">Kulüp</p>
+        <a href="kulup.html#neden">Kulüpte bir yıl</a>
+        <a href="kulup.html#simulator">Simülatörde uçuş eğitimi</a>
+        <a href="kulup.html#yarismalar">Yarışmalar ve F3P</a>
+        <a href="kulup.html#ogretmenler">Öğretmenler için sertifikalı eğitim</a>
+        <p class="menu__label">Bize ulaşın</p>
+        <a href="https://www.educat.com.tr" target="_blank" rel="noopener">www.educat.com.tr</a>
+        <a href="https://www.instagram.com/educatfly" target="_blank" rel="noopener">Instagram · @educatfly</a>
+        <a href="https://www.linkedin.com/company/educatfly" target="_blank" rel="noopener">LinkedIn · educatfly</a>
+      </div>
+    </div>
+  </nav>
+
+  <script src="js/sky.js"></script>
+  <script src="js/models.js?v=vertical"></script>
+  <script src="js/main.js?v=vertical3"></script>
+</body>
+</html>
